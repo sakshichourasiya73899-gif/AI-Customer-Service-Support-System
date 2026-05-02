@@ -1,4 +1,6 @@
 import { Button } from "@workspace/ui/components/button"
+import { add } from "@workspace/math/add"
+import { Input } from "@workspace/ui/components/input"
 
 export default function Page() {
   return (
@@ -8,10 +10,13 @@ export default function Page() {
           <h1 className="font-medium">Project ready!</h1>
           <p>You may now add components and start building.</p>
           <p>We&apos;ve already added the button component for you.</p>
+          <p>Web</p>
           <Button className="mt-2">Button</Button>
         </div>
         <div className="text-muted-foreground font-mono text-xs">
           (Press <kbd>d</kbd> to toggle dark mode)
+          <p>{add(1, 2)}</p>
+          <Input />
         </div>
       </div>
     </div>
